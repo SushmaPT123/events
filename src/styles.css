@@ -17,7 +17,7 @@ h2 { font-size: 1.7rem; }
 .script.big { font-size: 3rem; margin: .1em 0; line-height: 1.1; }
 .script.amp { font-size: 2rem; color: var(--accent); margin: 0; }
 .caps { text-transform: var(--caps); letter-spacing: .2em; }
-h1.caps { font-size: 2.4rem; letter-spacing: .25em; }
+h1.caps { font-size: clamp(1.5rem, 8vw, 2.4rem); letter-spacing: .2em; overflow-wrap: anywhere; }
 .small { font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; }
 .muted { opacity: .75; }
 .family { font-family: var(--font-heading); font-size: 1.25rem; margin: .4em 0; }
@@ -238,3 +238,20 @@ h1.caps { font-size: 2.4rem; letter-spacing: .25em; }
 @media (min-width: 900px) and (min-aspect-ratio: 5/4) {
   .page-closing { margin-left: auto; margin-right: 5%; max-width: 480px; }
 }
+
+/* ---------- phones ---------- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+button, a, select, .env-seal { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+/* use the visible height on phones (the address bar makes 100vh too tall) */
+@supports (height: 100svh) {
+  body, .hero, .envelope, .page, .page .hero { min-height: 100svh; }
+}
+.music-btn { right: max(14px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); }
+.theme-picker { top: max(10px, env(safe-area-inset-top)); right: max(10px, env(safe-area-inset-right)); }
+.env-seal, .music-btn, .btn { min-width: 44px; min-height: 44px; }
+@media (max-width: 420px) {
+  .theme-picker select { max-width: 150px; }
+}
+
+/* never let a phone's auto dark mode recolour the invitation */
+:root { color-scheme: light only; }

@@ -1,0 +1,32 @@
+{
+  "couple": { "first": "Asha", "second": "Rohan" },
+  "tagline": "Some stories are written in the stars,\nand ours is just beginning.",
+  "intro": "We invite you to celebrate the wedding of",
+  "parents": {
+    "heading": "With the blessings of our beloved parents",
+    "families": ["Smt. Parent One & Sri Parent Two", "Smt. Parent Three & Sri Parent Four"],
+    "note": "whose love shaped us and whose blessings guide us."
+  },
+  "weddingDate": "2027-03-14T08:00:00+05:30",
+  "dateLabel": "14 · 03 · 2027",
+  "dayLabel": "Sunday",
+  "quote": "The best is yet to come.",
+  "events": [
+    { "name": "Welcome Dinner", "date": "Saturday, 13 March 2027", "time": "7:00 PM onwards", "place": "Garden Pavilion" },
+    { "name": "Wedding Ceremony", "date": "Sunday, 14 March 2027", "time": "8:00 AM – 8:30 AM", "place": "Garden Pavilion" },
+    { "name": "Reception", "date": "Sunday, 14 March 2027", "time": "7:00 PM onwards", "place": "Garden Pavilion" }
+  ],
+  "venue": {
+    "name": "Garden Pavilion",
+    "address": "123 Example Road, Your City – 000000",
+    "mapsUrl": "https://maps.google.com/?q=Your+Venue"
+  },
+  "gallery": [
+    "https://picsum.photos/seed/invite1/600/800",
+    "https://picsum.photos/seed/invite2/600/800",
+    "https://picsum.photos/seed/invite3/600/800"
+  ],
+  "music": "/music/song.mp3",
+  "rsvpEndpoint": "/api/rsvp",
+  "credit": "Made with love"
+}
